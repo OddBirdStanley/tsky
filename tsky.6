@@ -1,0 +1,30 @@
+.TH TSKY 6
+.SH NAME
+tsky \- lightweight sky globe visualizer
+.SH SYNOPSIS
+.B tsky
+[\fB\-s\fR \fIFILE\fR]
+[\fB\-t\fR \fIFILE\fR]
+[\fB\-d\fR \fIFILE\fR]
+[\fB\-l\fR \fINUM\fR]
+[\fB\-h\fR]
+.SH DESCRIPTION
+\fBtsky\fR renders a 3D sky globe in terminal and shows information about stars and constellations.
+.SH OPTIONS
+.TP
+\fB\-s\fR \fIFILE\fR
+Use \fIFILE\fR as star database. Default is \fIstars.csv\fR.
+.TP
+\fB\-t\fR \fIFILE\fR
+Use \fIFILE\fR as track database. Default is \fItracks.csv\fR.
+.TP
+\fB\-d\fR \fIFILE\fR
+Output debug messages to \fIFILE\fR. Default does not output.
+.TP
+\fB\-l\fR \fINUM\fR
+Compute at most \fINUM\fR stars of the greatest visual magnitudes.
+.TP
+\fB\-h\fR
+Display help message.
+.SH TUTORIAL
+Press \fBh\fR while running the program to see a list of key binds.
